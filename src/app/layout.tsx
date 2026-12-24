@@ -8,7 +8,8 @@ import { font } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Next.js template",
+  // Each page sets its own title, shown as "Posts | Next.js template"
+  title: { template: "%s | Next.js template", default: "Next.js template" },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

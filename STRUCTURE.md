@@ -148,7 +148,15 @@ Example: a profile page at `/profile`.
 1. Create `src/app/(admin)/profile/page.tsx`. Next.js requires a default export here; everywhere else, use named exports.
 
    ```tsx
+   import type { Metadata } from "next";
    import { useTranslations } from "next-intl";
+   import { getTranslations } from "next-intl/server";
+
+   // Title of the browser tab
+   export async function generateMetadata(): Promise<Metadata> {
+     const t = await getTranslations("nav");
+     return { title: t("profile") };
+   }
 
    export default function ProfilePage() {
      const t = useTranslations("nav");

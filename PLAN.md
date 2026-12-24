@@ -11,12 +11,20 @@ What is left to do before front-end developers can start new projects from this 
 - [x] Login page with a fake login.
 - [x] English and German texts.
 - [x] Tests, commit hook and CI.
+- [x] A translated title for each page.
+- [x] Basic security headers, in `next.config.ts`.
 
 ## Authentication
 
 - [ ] Protect pages: send users without a token to `/login`. Do it in `src/proxy.ts`, where the token is already read.
+- [ ] Check access in each server action too. `src/proxy.ts` is not enough on its own, because anyone can call an action directly.
 - [ ] Add a link to the login page and a log out button. Neither exists yet.
 - [ ] Redirect to login when the API rejects the token. Today the page shows an error, or loads without a token.
+
+## Security
+
+- [ ] Add a [Content Security Policy](https://nextjs.org/docs/app/guides/content-security-policy), which limits the scripts a page can run. It needs a new code (nonce) for each request, set in `src/proxy.ts`.
+- [ ] Add the `Strict-Transport-Security` header in each project once its site runs on HTTPS only. Some hosts add it for you.
 
 ## Team workflow
 
