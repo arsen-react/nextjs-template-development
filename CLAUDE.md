@@ -28,6 +28,7 @@ A pre-commit hook (husky, lint-staged) runs ESLint and Prettier on the staged fi
 ## Where things are
 
 - `src/app/layout.tsx`: providers (next-intl, next-themes, tooltips, toasts), page title. The font is in `fonts.ts`.
+- `next.config.ts`: security headers for every address
 - `src/app/globals.css`: Tailwind and the theme colours of both themes
 - `src/app/global-error.tsx`: replaces the root layout when it fails, so it has its own providers and is always in English
 - `src/app/(admin)/`: pages with the sidebar, with their own `error.tsx` so the sidebar stays. `layout.tsx` has the header; menu items are in `_lib/nav-items.ts`. `login` and the 404 page are outside it.
@@ -71,6 +72,7 @@ If a skill disagrees with this file or `STRUCTURE.md`, the project files win.
 - Load data in server components, never in `useEffect`. Put slow parts in their own `async` component inside `<Suspense>`, and use `Promise.all` for independent requests.
 - Change data in server actions named `<verb><Noun>Action`. Check the input with zod, then call `refresh()`. Client components call the action in `try`/`catch` and show a toast or message.
 - Pass client components only the fields they use.
+- Every page exports `generateMetadata` with a translated `title`. The template in `src/app/layout.tsx` adds the app name.
 - File names are kebab-case. Import the file itself, such as `@/components/form-field`; do not add `index.ts` files. Use `@/` for shared code and relative imports inside a page's folder.
 - Code used by one page stays in its `_components` and `_lib`. Move it to `src/components` or `src/lib` when a second page needs it. A page must not import from another page's private folders. ESLint enforces this.
 - `lib` and `i18n` must not import from `app`, `components` or `hooks`.

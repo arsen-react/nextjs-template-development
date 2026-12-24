@@ -131,6 +131,10 @@ The switches are in the header and on the login page. Until the user chooses, th
 - Texts are in `src/i18n/locales`, one file per language. German is an example; replace it with the languages you need. [STRUCTURE.md](STRUCTURE.md#texts-and-languages) has the steps.
 - The language is not part of the address. If search engines must find each language, add [next-intl routing](https://next-intl.dev/docs/routing).
 
+## Security headers
+
+`next.config.ts` sends a few security headers with every page. They stop other sites from showing yours in a frame, and turn off the camera, microphone and location. Change them there if your project needs one of these.
+
 ## API and login token
 
 The browser never calls your API. Pages and server actions do, through `apiClient` in `src/lib/api`, which sends the saved token. The token is in an `httpOnly` cookie, so scripts in the browser cannot read it.
@@ -144,7 +148,7 @@ Pages are not protected yet, so they open without a login. To log out, call `cle
 ## Starting a new project from this template
 
 1. Copy the template into a new folder or repository. In a new folder, run `git init` before `pnpm install`, or the commit hook is not set up.
-2. Change `name` in `package.json` and `title` in `src/app/layout.tsx`.
+2. Change `name` in `package.json`, and the app name in both parts of `title` in `src/app/layout.tsx`.
 3. Set your API address in `.env.local`, and the token settings in `src/lib/constants.ts`.
 4. Set your brand colours in `src/app/globals.css`, for the light and the dark theme, and your font in `src/app/fonts.ts`. Check that text is readable in both themes.
 5. Replace the logo, `public/logo.svg`, and the browser tab icon, `src/app/icon.svg`.

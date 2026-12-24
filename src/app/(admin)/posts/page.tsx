@@ -1,4 +1,5 @@
 import { InfoIcon } from "lucide-react";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import { Alert, AlertTitle } from "@/components/ui/alert";
@@ -7,6 +8,11 @@ import { getUsers } from "@/lib/api/users";
 import { CreatePostDialog } from "./_components/create-post-dialog";
 import { PostsTable } from "./_components/posts-table";
 import { PostsTableSkeleton } from "./_components/posts-table-skeleton";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("posts");
+  return { title: t("title") };
+}
 
 export default async function PostsPage({ searchParams }: PageProps<"/posts">) {
   const [t, params] = await Promise.all([
