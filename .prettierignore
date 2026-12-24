@@ -1,0 +1,6 @@
+.claude
+.next
+next-env.d.ts
+*.md
+pnpm-lock.yaml
+pnpm-workspace.yaml

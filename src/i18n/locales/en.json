@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "main": "Main",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "posts": "Posts",
+    "skipToContent": "Skip to content",
+    "logo": "Logo",
+    "toggleSidebar": "Toggle sidebar"
+  },
+  "settings": {
+    "language": "Language: {name}",
+    "theme": "Switch theme",
+    "notifications": "Notifications"
+  },
+  "login": {
+    "title": "Log in",
+    "submit": "Log in",
+    "email": "Email",
+    "emailRequired": "Enter your email",
+    "emailInvalid": "Enter a valid email, such as name@example.com",
+    "password": "Password",
+    "passwordRequired": "Enter your password",
+    "failed": "Login failed. Check your email and password, then try again."
+  },
+  "posts": {
+    "title": "Posts",
+    "testApiNotice": "This page uses a test API. It accepts new and deleted posts, but does not save them.",
+    "empty": "No posts yet",
+    "columnTitle": "Title",
+    "columnAuthor": "Author",
+    "columnActions": "Actions",
+    "unknownAuthor": "Unknown",
+    "create": "Create post",
+    "created": "Post created",
+    "createFailed": "The post was not created. Try again.",
+    "delete": "Delete",
+    "deletePost": "Delete {title}",
+    "deleteConfirm": "Delete this post?",
+    "deleted": "Post deleted",
+    "deleteFailed": "The post was not deleted. Try again.",
+    "author": "Author",
+    "authorRequired": "Choose an author",
+    "postTitle": "Title",
+    "postTitleRequired": "Enter a title",
+    "text": "Text",
+    "textRequired": "Enter text",
+    "cancel": "Cancel",
+    "emptyHint": "Create the first post to see it here.",
+    "deleteHint": "“{title}” will be deleted.",
+    "authorPlaceholder": "Choose an author"
+  },
+  "status": {
+    "loading": "Loading…",
+    "errorTitle": "This page could not be loaded",
+    "errorHint": "Try again. If it keeps failing, come back later.",
+    "notFoundTitle": "Page not found",
+    "notFoundHint": "Check the address, or go back to the home page.",
+    "goHome": "Go to home page",
+    "retry": "Try again"
+  },
+  "pagination": {
+    "label": "Pages",
+    "page": "Page {page}",
+    "previous": "Previous",
+    "next": "Next"
+  }
+}

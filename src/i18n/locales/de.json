@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "main": "Hauptmenü",
+    "home": "Startseite",
+    "dashboard": "Dashboard",
+    "posts": "Beiträge",
+    "skipToContent": "Zum Inhalt springen",
+    "logo": "Logo",
+    "toggleSidebar": "Seitenleiste umschalten"
+  },
+  "settings": {
+    "language": "Sprache: {name}",
+    "theme": "Design wechseln",
+    "notifications": "Benachrichtigungen"
+  },
+  "login": {
+    "title": "Anmelden",
+    "submit": "Anmelden",
+    "email": "E-Mail",
+    "emailRequired": "Geben Sie Ihre E-Mail-Adresse ein",
+    "emailInvalid": "Geben Sie eine gültige E-Mail-Adresse ein, z. B. name@example.com",
+    "password": "Passwort",
+    "passwordRequired": "Geben Sie Ihr Passwort ein",
+    "failed": "Anmeldung fehlgeschlagen. Prüfen Sie E-Mail und Passwort und versuchen Sie es erneut."
+  },
+  "posts": {
+    "title": "Beiträge",
+    "testApiNotice": "Diese Seite nutzt eine Test-API. Sie nimmt neue und gelöschte Beiträge an, speichert sie aber nicht.",
+    "empty": "Noch keine Beiträge",
+    "columnTitle": "Titel",
+    "columnAuthor": "Autor",
+    "columnActions": "Aktionen",
+    "unknownAuthor": "Unbekannt",
+    "create": "Beitrag erstellen",
+    "created": "Beitrag erstellt",
+    "createFailed": "Der Beitrag wurde nicht erstellt. Versuchen Sie es erneut.",
+    "delete": "Löschen",
+    "deletePost": "{title} löschen",
+    "deleteConfirm": "Diesen Beitrag löschen?",
+    "deleted": "Beitrag gelöscht",
+    "deleteFailed": "Der Beitrag wurde nicht gelöscht. Versuchen Sie es erneut.",
+    "author": "Autor",
+    "authorRequired": "Wählen Sie einen Autor",
+    "postTitle": "Titel",
+    "postTitleRequired": "Geben Sie einen Titel ein",
+    "text": "Text",
+    "textRequired": "Geben Sie einen Text ein",
+    "cancel": "Abbrechen",
+    "emptyHint": "Erstellen Sie den ersten Beitrag, um ihn hier zu sehen.",
+    "deleteHint": "„{title}“ wird gelöscht.",
+    "authorPlaceholder": "Autor wählen"
+  },
+  "status": {
+    "loading": "Wird geladen…",
+    "errorTitle": "Diese Seite konnte nicht geladen werden",
+    "errorHint": "Versuchen Sie es erneut. Wenn es weiterhin fehlschlägt, kommen Sie später wieder.",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundHint": "Prüfen Sie die Adresse oder gehen Sie zurück zur Startseite.",
+    "goHome": "Zur Startseite",
+    "retry": "Erneut versuchen"
+  },
+  "pagination": {
+    "label": "Seiten",
+    "page": "Seite {page}",
+    "previous": "Zurück",
+    "next": "Weiter"
+  }
+}
